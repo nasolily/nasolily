@@ -1,4 +1,4 @@
-<div align="center">
+w<div align="center">
 
 # 🌷 hi, i'm nadia! 🌷
 
@@ -81,8 +81,6 @@
 <p>
 <img src="https://img.shields.io/badge/Git-FFB5A7?style=for-the-badge&logo=git&logoColor=white">
 <img src="https://img.shields.io/badge/Sitefinity%20CMS-FFD1BA?style=for-the-badge">
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-FFC8DD?style=for-the-badge&logo=intellijidea&logoColor=white">
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-FFAFCC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
 <img src="https://img.shields.io/badge/Microsoft%20Office-FFD6E0?style=for-the-badge&logo=microsoftoffice&logoColor=white">
 </p>
 
@@ -107,13 +105,6 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nasolily&layout=compact&theme=ambient_gradient&hide_border=true)
 
 </div>
-
----
-
-## 🌸 2026 goals
-
-- build a portfolio website
-- complete data analytics projects
 
 ---
 
