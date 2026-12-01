@@ -1,4 +1,4 @@
-w<div align="center">
+<div align="center">
 
 # 🌷 hi, i'm nadia! 🌷
 
@@ -88,11 +88,11 @@ w<div align="center">
 
 ## currently working on
 
+- ⭐ strengthening my Java & DSA skills
+
 - building my personal portfolio
 
-- creating a Valorant Match Analyzer
-
-- strengthening my SQL & DSA skills
+- developing a Discord bot with currency and pet systems
 
 ---
 
@@ -109,8 +109,6 @@ w<div align="center">
 ---
 
 <div align="center">
-
-### 💗 thanks for stopping by!
 
 *"we will always have STEM with us. some things will drop out of the public eye and go away, but there will always be science, engineering, and technology." - katherine johnson* 🌸
 
